@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GulaMilkita/GulaMilkita/main/banner.jpg" alt="Profile Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/GulaMilkita/GulaMilkita/main/banner.jpg?v=2" alt="Profile Banner" width="100%" />
 </p>
 
 <p align="center">
