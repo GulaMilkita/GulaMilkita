@@ -1,34 +1,17 @@
 <p align="center">
-  <img src="./banner.png" alt="Profile Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/GulaMilkita/GulaMilkita/main/banner.jpg" alt="Profile Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=USERNAME_KAMU&style=for-the-badge&color=1f2937" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=GulaMilkita&style=for-the-badge&color=1f2937" alt="Profile views" />
 </p>
 
 ```ts
-interface PlayerProfile {
-  role: string;
-  university: string;
-  platform: string[];
-  mains: {
-    pc: string[];
-    mobile: string[];
-  };
-  playstyle: string;
-  currentQuest: string;
-}
-
-const playerOne: PlayerProfile = {
+const playerOne = {
   role: "Informatics Student & Builder",
-  university: 'UPN "Veteran" Yogyakarta',
-  platform: ["Windows PC (SSD + USB 3.0 HDD)", "Mobile"],
-  mains: {
-    pc: ["Tekken"],
-    mobile: ["Mobile Legends", "Free Fire"],
-  },
-  playstyle: "Skill-based, fast execution, zero pay-to-win patience",
-  currentQuest: "JARVIS MVP (Python + SQLite)",
+  campus: 'UPN "Veteran" Yogyakarta',
+  games: ["Tekken"],
+  focus: "Finding Happiness in the Engineering Department",
 };
 
-console.log(`GGWP — ${playerOne.currentQuest}`);
+console.log(`GGWP — ${playerOne.focus}`);
