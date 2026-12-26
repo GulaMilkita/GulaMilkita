@@ -48,7 +48,5 @@ I enjoy turning ideas into working code—from local scripts to full-stack web a
   <a href="https://github.com/GulaMilkita">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://store.steampowered.com/app/1778820/TEKKEN_8/">
-    <img src="https://img.shields.io/badge/Tekken-PC%20Player-111827?style=for-the-badge&logo=steam&logoColor=white" alt="Tekken Profile" />
-  </a>
+  <img src="https://img.shields.io/badge/Tekken-Main%3A%20Jin%20%7C%20ID%3A%20GulaMilkita-111827?style=for-the-badge&logo=steam&logoColor=white" alt="Tekken Main and ID" />
 </p>
