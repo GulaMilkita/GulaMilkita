@@ -23,7 +23,7 @@ I enjoy turning ideas into working code—from local scripts to full-stack web a
 
 ## Interests
 
-* Skill-based gaming (**Tekken** on PC, **Mobile Legends**, and **Free Fire**)
+* Skill-based gaming (**Tekken** on PC)
 * Audio setup & IEM tuning, plus AI soundtrack experiments
 * Seamless video looping edits in Alight Motion
 
